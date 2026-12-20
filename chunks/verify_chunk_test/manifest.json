@@ -1,0 +1,1 @@
+{"id": "verify_chunk_test", "name": "test.mp4", "totalSize": 20, "chunkSize": 10, "chunkCount": 2, "mimeType": "video/mp4", "files": ["part-0000.bin", "part-0001.bin"]}
